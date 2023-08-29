@@ -1,36 +1,33 @@
 ## Configurações por unidade
 
-### Jandira
+### Unidade Jandira
 * IP: 192.168.0.176
 * Nome do Servidor: servervar
 * Usuario: Desenvolvedor06
 * senha: desenvti
 
 ### Sobre a Aplicação
-* Aplicação: app.py (Python com Flask)
-* Local da aplicação: c:\python\my-vev\
-* Comando para executar a aplicação: Dentro da pasta do projeto executar python app.py
-* Tipo de Execução: Bat inicia com o Windows
+* Aplicação: C# .net core
+* Local da aplicação: [Link do Repositorio da API Local](https://github.com/varsolutions/apilocalVar)
+* Tipo de Execução: IIS porta 5000 apenas https
 
 ### Exposição da API
-* Servidor Nginx (Com SSL)
-* Local de instalação: c:\nginx
-
+* IIS
 
 ### Sobre o Certificado
-* Local: c:\certificados
 * Tipo: AutoAssinado
+* Forma de Geração: Gerado no proprio IIS com o nome servervar
 
-#### Procedimento para geração
+#### Procedimento para geração manual do certificado
 * Abra o CMD 
  > * openssl genpkey -algorithm RSA -out localhost.key
  > * openssl req -new -key localhost.key -out localhost.csr (Nesta etapa será necessário preencher alguns campos utilizando o nome do servidor como servervar)
  > * openssl x509 -req -days 365 -in localhost.csr -signkey localhost.key -out localhost.crt
 
-### API C#
 
-Temos uma API rodando no IIS do servidor local.
-[Link do Repositorio da API Local](https://github.com/varsolutions/apilocalVar)
+
+
+
 
 
 
