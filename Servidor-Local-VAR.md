@@ -27,7 +27,14 @@
  > * openssl req -new -key localhost.key -out localhost.csr (Nesta etapa será necessário preencher alguns campos utilizando o nome do servidor como servervar)
  > * openssl x509 -req -days 365 -in localhost.csr -signkey localhost.key -out localhost.crt
 
+### API C#
 
+Temos uma API rodando no IIS do servidor local.
+
+
+
+
+--- A API em python foi desativada
 ### API Python
 ```python
 from flask import Flask,jsonify
